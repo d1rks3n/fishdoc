@@ -1,6 +1,6 @@
 {
-    "name": "fanglisten_app",
-    "short_name": "fanglisten_app",
+    "name": "FishDoc v0.9.81",
+    "short_name": "FishDoc",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
