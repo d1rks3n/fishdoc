@@ -1,0 +1,114 @@
+[
+  {
+    "id": "erster_fang",
+    "titel": "Erster Fang",
+    "beschreibung": "Trage deinen allerersten Fisch in FishDoc ein.",
+    "punkte": 10,
+    "anzahl": 1
+  },
+  {
+    "id": "silber_premiere",
+    "titel": "Silber-Premiere",
+    "beschreibung": "Fange deine erste Meerforelle.",
+    "punkte": 30,
+    "fischart": "meerforelle",
+    "anzahl": 1
+  },
+  {
+    "id": "zander_koenig",
+    "titel": "Zander-König",
+    "beschreibung": "Fange einen kapitalen Zander ab 90 cm.",
+    "punkte": 50,
+    "fischart": "zander",
+    "mindestLaengeCm": 90
+  },
+  {
+    "id": "meter_hecht",
+    "titel": "Meter-Hecht",
+    "beschreibung": "Knacke die magische 100-cm-Marke beim Hecht.",
+    "punkte": 50,
+    "fischart": "hecht",
+    "mindestLaengeCm": 100
+  },
+  {
+    "id": "kirschen_barsch",
+    "titel": "Kirschen-Barsch",
+    "beschreibung": "Fange einen Ausnahmebarsch ab 40 cm.",
+    "punkte": 40,
+    "fischart": "barsch",
+    "mindestLaengeCm": 40
+  },
+  {
+    "id": "ostsee_silber",
+    "titel": "Ostsee-Silber",
+    "beschreibung": "Fange eine Meerforelle ab 60 cm.",
+    "punkte": 45,
+    "fischart": "meerforelle",
+    "mindestLaengeCm": 60
+  },
+  {
+    "id": "topwater_barsch",
+    "titel": "Topwater-Adrenalin",
+    "beschreibung": "Fange einen Barsch ab 40 cm auf Popper oder Stickbait.",
+    "punkte": 50,
+    "fischart": "barsch",
+    "mindestLaengeCm": 40,
+    "methoden": ["popper", "stickbait"]
+  },
+  {
+    "id": "finesse_meister",
+    "titel": "Finesse-Meister",
+    "beschreibung": "Fange 5 Fische mit Dropshot-, Carolina-, Texas-, Ned-, Free- oder Kickback-Rig.",
+    "punkte": 25,
+    "anzahl": 5,
+    "methoden": ["dropshot", "carolinaRig", "texasRig", "nedRig", "freeRig", "kickbackRig"]
+  },
+  {
+    "id": "blech_feder",
+    "titel": "Blech & Feder",
+    "beschreibung": "Fange einen Fisch auf Blinker, Spinner, Spoon, Sbirolino oder Fliege.",
+    "punkte": 15,
+    "anzahl": 1,
+    "methoden": ["blinker", "spinner", "spoon", "sbirolino", "fliegenfischen"]
+  },
+  {
+    "id": "hardbait_spezialist",
+    "titel": "Hardbait-Spezialist",
+    "beschreibung": "Fange 5 Fische auf Wobbler, Twitchbait, Crankbait oder Stickbait.",
+    "punkte": 25,
+    "anzahl": 5,
+    "methoden": ["wobbler", "twitchbait", "crankbait", "stickbait"]
+  },
+  {
+    "id": "schleicher_hattrick",
+    "titel": "Schleicher-Hattrick",
+    "beschreibung": "Fange 3 Aale in einer Nacht-Session.",
+    "punkte": 35,
+    "fischart": "aal",
+    "anzahl": 3,
+    "proNacht": true
+  },
+  {
+    "id": "nachtschicht",
+    "titel": "Nachtschicht",
+    "beschreibung": "Fange 5 Fische in der Dämmerung oder Nacht.",
+    "punkte": 20,
+    "anzahl": 5,
+    "tageszeiten": ["nacht", "daemmerung"]
+  },
+  {
+    "id": "sturm_angler",
+    "titel": "Sturm-Angler",
+    "beschreibung": "Fange einen Fisch bei mindestens 35 km/h Wind.",
+    "punkte": 30,
+    "anzahl": 1,
+    "minWindKmh": 35
+  },
+  {
+    "id": "arten_sammler",
+    "titel": "Arten-Sammler",
+    "beschreibung": "Fange mindestens 5 verschiedene Fischarten.",
+    "punkte": 25,
+    "verschiedeneArten": 5
+  }
+]
